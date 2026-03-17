@@ -13,7 +13,6 @@
 - [English: Faq](English-Faq)
 - [English: Docs Quality Checklist](English-Docs-Quality-Checklist)
 - [English: Extreme Programming](English-Extreme-Programming)
-- [English: Add A Plugin](English-Add-A-Plugin)
 - [English: Other Editors](English-Other-Editors)
 - [English: Wiki Sync](English-Wiki-Sync)
 
@@ -28,7 +27,6 @@
 - [Portuguese: Faq](Portuguese-Faq)
 - [Portuguese: Docs Quality Checklist](Portuguese-Docs-Quality-Checklist)
 - [Portuguese: Extreme Programming](Portuguese-Extreme-Programming)
-- [Portuguese: Add A Plugin](Portuguese-Add-A-Plugin)
 - [Portuguese: Other Editors](Portuguese-Other-Editors)
 - [Portuguese: Wiki Sync](Portuguese-Wiki-Sync)
 
