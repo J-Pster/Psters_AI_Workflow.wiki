@@ -21,5 +21,6 @@ This folder contains the English version of the documentation.
 - `extreme-programming.md`
 - `hooks-reference.md`
 - `faq.md`
+- `marketing-workflows.md`
 - `docs-quality-checklist.md`
 - `wiki-sync.md`

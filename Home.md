@@ -13,6 +13,7 @@ This wiki is synchronized from the repository `docs/` folder.
 - [English: Faq](English-Faq)
 - [English: Docs Quality Checklist](English-Docs-Quality-Checklist)
 - [English: Extreme Programming](English-Extreme-Programming)
+- [English: Marketing Workflows](English-Marketing-Workflows)
 - [English: Other Editors](English-Other-Editors)
 - [English: Wiki Sync](English-Wiki-Sync)
 
@@ -27,6 +28,7 @@ This wiki is synchronized from the repository `docs/` folder.
 - [Portuguese: Faq](Portuguese-Faq)
 - [Portuguese: Docs Quality Checklist](Portuguese-Docs-Quality-Checklist)
 - [Portuguese: Extreme Programming](Portuguese-Extreme-Programming)
+- [Portuguese: Marketing Workflows](Portuguese-Marketing-Workflows)
 - [Portuguese: Other Editors](Portuguese-Other-Editors)
 - [Portuguese: Wiki Sync](Portuguese-Wiki-Sync)
 
